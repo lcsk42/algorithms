@@ -38,7 +38,7 @@ public final class SortUtil {
      *
      * @param firstElement  第一个元素
      * @param secondElement 第二个元素
-     * @return 若第一个元素小于第二个元素返回true，否则返回false
+     * @return 若第一个元素小于第二个元素返回 true，否则返回 false
      */
     public static <T extends Comparable<T>> boolean less(T firstElement, T secondElement) {
         return firstElement.compareTo(secondElement) < 0;
@@ -49,7 +49,7 @@ public final class SortUtil {
      *
      * @param firstElement  第一个元素
      * @param secondElement 第二个元素
-     * @return 若第一个元素大于第二个元素返回true，否则返回false
+     * @return 若第一个元素大于第二个元素返回 true，否则返回 false
      */
     public static <T extends Comparable<T>> boolean greater(T firstElement, T secondElement) {
         return firstElement.compareTo(secondElement) > 0;
@@ -60,7 +60,7 @@ public final class SortUtil {
      *
      * @param firstElement  第一个元素
      * @param secondElement 第二个元素
-     * @return 若第一个元素大于等于第二个元素返回true，否则返回false
+     * @return 若第一个元素大于等于第二个元素返回 true，否则返回 false
      */
     static <T extends Comparable<T>> boolean greaterOrEqual(T firstElement, T secondElement) {
         return firstElement.compareTo(secondElement) >= 0;
@@ -132,7 +132,7 @@ public final class SortUtil {
      * 生成双精度浮点数数组的函数，数组大小预定义。
      *
      * @param size 结果数组的大小
-     * @return 随机生成的双精度浮点数数组，每个元素范围在[0, 1)之间
+     * @return 随机生成的双精度浮点数数组，每个元素范围在 [0, 1) 之间
      */
     public static Double[] generateArray(int size) {
         Double[] arr = new Double[size];
@@ -145,7 +145,7 @@ public final class SortUtil {
     /**
      * 生成双精度浮点数的函数。
      *
-     * @return 范围在[0, 1)之间的双精度浮点数
+     * @return 范围在 [0, 1) 之间的双精度浮点数
      */
     public static Double generateDouble() {
         return RANDOM.nextDouble();
@@ -154,7 +154,7 @@ public final class SortUtil {
     /**
      * 生成整数值的函数。
      *
-     * @return 范围在[0, n)之间的整数值
+     * @return 范围在 [0, n) 之间的整数值
      */
     public static int generateInt(int n) {
         return RANDOM.nextInt(n);
